@@ -9,15 +9,12 @@ import (
 	"strings"
 	"sync"
 )
-
 // Filling in details
 const (
 	StudentName    = "Name"
 	StudentSurname = "Surname"
 	StudentID      = "StudentID"
 )
-
-
 // SortChunk
 // used ai to understand how ChunkCount returns when chunks n numbers are split into
 
